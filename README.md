@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm [Your Name]</h1>
+<h1 align="center">Hi 👋, I'm Paishiching Marma</h1>
 <h3 align="center">Full-Stack Software Engineer | Mobile App & E-Commerce Architect</h3>
 
 <p align="center">
