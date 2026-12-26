@@ -17,7 +17,7 @@ I am a versatile **Software Developer & Engineer** with hands-on expertise acros
 - 🔭 **Currently building:** Scalable SaaS, E-Commerce platforms, and Cross-platform Mobile Apps.
 - 💡 **Core Focus:** Full-Stack Web Architecture, RESTful APIs, Database Design & Software Engineering.
 - 🌍 **Location:** Dhaka, Bangladesh 🇧🇩
-- 📫 **Reach me at:** **[your-email@gmail.com](mailto:your-email@gmail.com)**
+- 📫 **Reach me at:** **[your-email@gmail.com](mailto:pashiching@gmail.com)**
 - ⚡ **Fun fact:** I love writing clean, maintainable code across multiple tech stacks!
 
 ---
